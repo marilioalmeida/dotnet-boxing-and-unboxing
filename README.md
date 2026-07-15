@@ -2,7 +2,7 @@
 
 Runnable companion code for the post **"Boxing and unboxing: the invisible allocation"**.
 
-- 🇬🇧 English — https://www.marilioalmeida.com/blog/boxing-and-unboxing/
+- 🇺🇸 English — https://www.marilioalmeida.com/blog/boxing-and-unboxing/
 - 🇧🇷 Português — https://www.marilioalmeida.com/pt/blog/boxing-e-unboxing/
 
 ## What it shows
